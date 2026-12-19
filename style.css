@@ -1,24 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Cantarell:wght@400;700&display=swap');
 
-.cantarell-regular {
-  font-family: "Cantarell", sans-serif;
-  font-weight: 400;
-  font-style: normal;
+*{
+    box-sizing: border-box;
 }
 
-.cantarell-bold {
-  font-family: "Cantarell", sans-serif;
-  font-weight: 700;
-  font-style: normal;
+body {
+    background-color: darkolivegreen;
+    color: #d4a373;
+    font-family: 'Cantarell';
+    text-align: center;
+    padding: 6px 20px 6px 170px;
+    margin: 0;
+    flex-direction: column;
+    justify-content: space-between;
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
 }
 
-.cantarell-regular-italic {
-  font-family: "Cantarell", sans-serif;
-  font-weight: 400;
-  font-style: italic;
+header h1,
+header p,
+footer p {
+    margin: 4px 0;
 }
 
-.cantarell-bold-italic {
-  font-family: "Cantarell", sans-serif;
-  font-weight: 700;
-  font-style: italic;
+aside {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 100vh;
+    background: #171F04;
+    color: blanchedalmond;
+    border-right: 4px solid forestgreen;
+    padding: 24px 14px;
+    text-align: left;
+}
+
+aside h2 {
+    margin: 0 0 12px;
+}
+ 
+aside a {
+    display: block;
+    margin-top: 6px;
+    padding: 6px 8px;
+    color: blanchedalmond;
+    font-weight: bold;
+    text-decoration: none;
+}
+    
+aside a:hover {
+    background: blanchedalmond;
+    color: #171F04;
+}
+
+main {
+    position: relative;
+    width: 460px;
+    height: 260px;
+    margin: 150px auto;
+}
+
+section {
+    position: relative;
+    z-index: 2;
+    width: 105%;
+    height: 110%;
+    padding-top: 24px;
+    background-color: #3b3300;
+    background-image: url("https://www.transparenttextures.com/patterns/dark-wood.png");
+    border: 7px solid #362307;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+.notebook {
+    width: 170px;
+    height: 205px;
+    margin: 0 auto;
+    background-color: #171F04;
+    border-left: 6px solid #976123;
+    padding: 34px 16px 20px 22px;
+    transform: rotate(-3deg);
+    box-shadow: inset 14px 0 18px -10px rgba(0, 0, 0, 0.4), 0 6px 14px rgba(0, 0, 0, 0.4);
+}
+
+.notebook h2 {
+    margin: 0 0 12px;
+    font-size: 1.3rem;
+}
+
+.notebook p {
+    margin: 0;
+    font-size: 0.95rem;
+    line-height: 24px;
+}
+
+article,
+figure {
+    margin: 0;
+    padding: 8px;
+    background: whitesmoke;
+    font-size: 0.9rem;
+}
+
+article h2,
+article p {
+    margin: 0 0 6px;
+}
+
+article h2 {
+    font-size: 1.1rem;
+}
+
+ul {
+    margin: 0;
+    padding-left: 20px;
+    text-align: left;
+}
+
+figure img {
+    width: 100%;
+    height: 95px;
+    object-fit: cover;
+    display: block;
+}
+
+figcaption {
+    font-size: 0.8rem;
+    margin-top: 4px;
+}
+
+.drawer {
+    position: absolute;
+    z-index: 1;
+    padding: 10px;
+    background-color: #4a320d;
+    border: 4px solid #362307;
+    box-shadow: inset 0 0 18px rgba(0, 0, 0, 0.45);
+    transition: transform 0.4s ease;
+    overflow: hidden;
+}
+
+#top-drawer {
+    top: -24px;
+    left: 80px;
+    width: 325px;
+    height: 185px;
+    padding-top: 30px;
+}
+
+#top-drawer:hover {
+    transform: translateY(-135px);
+}
+
+#left-drawer {
+    top: 25px;
+    left: -24px;
+    width: 220px;
+    height: 230px;
+    padding-left: 30px;
+    padding-right: 32px;
+    padding-top: 45px;
+}
+
+#left-drawer:hover {
+    transform: translateX(-165px);
+}
+
+#bottom-drawer {
+    bottom: -53px;
+    left: 80px;
+    top: auto;
+    width: 325px;
+    height: 185px;
+    padding-bottom: 30px;
+}
+
+#bottom-drawer:hover {
+    transform: translateY(135px);
+}
+
+#right-drawer {
+    top: 25px;
+    right: -45px;
+    left: auto;
+    width: 240px;
+    height: 230px;
+    padding-left: 30px;
+    padding-right: 20px;
+    padding-top: 15px;
+    padding-bottom: 10px;
+    
+}
+
+#right-drawer:hover {
+    transform: translateX(165px);
 }
